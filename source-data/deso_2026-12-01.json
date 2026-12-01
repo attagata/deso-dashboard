@@ -1,0 +1,740 @@
+{
+  "metadata": {
+    "data": "2026-12-01",
+    "alianca": "[DeSo] Death Soldiers",
+    "servidor": "2052",
+    "lider": "Dogs R Big x2",
+    "total_membros_painel": 79,
+    "poder_alianca_painel": 6221166992,
+    "fonte": "16 screenshots IMG_9289–IMG_9304",
+    "observacoes": [
+      "79 membros identificados nas capturas.",
+      "O Power individual do R5 não aparece na lista; preservado null.",
+      "Sem captura do histórico de membros; nenhuma entrada/saída inferida."
+    ]
+  },
+  "resumo_extraido": {
+    "total_jogadores_identificados": 79,
+    "por_posto": {
+      "R5": 1,
+      "R4": 8,
+      "R3": 36,
+      "R2": 3,
+      "R1": 31
+    },
+    "faltantes_vs_painel": 0
+  },
+  "jogadores": [
+    {
+      "nome": "Dogs R Big x2",
+      "posto": "R5",
+      "poder_milhoes": null,
+      "nivel": 30,
+      "ultima_atividade": "online",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "JessicaBR",
+      "posto": "R4",
+      "poder_milhoes": 96.4,
+      "nivel": 30,
+      "ultima_atividade": "online",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "garouone",
+      "posto": "R4",
+      "poder_milhoes": 85,
+      "nivel": 30,
+      "ultima_atividade": "online",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "ATT75",
+      "posto": "R4",
+      "poder_milhoes": 117.4,
+      "nivel": 30,
+      "ultima_atividade": "online",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "MaquinaMortiferaX",
+      "posto": "R4",
+      "poder_milhoes": 124.8,
+      "nivel": 30,
+      "ultima_atividade": "8m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "baiano moraes",
+      "posto": "R4",
+      "poder_milhoes": 88,
+      "nivel": 29,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "LDX trop",
+      "posto": "R4",
+      "poder_milhoes": 121.2,
+      "nivel": 30,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Monte Verde1",
+      "posto": "R4",
+      "poder_milhoes": 101.7,
+      "nivel": 30,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Amilton123",
+      "posto": "R4",
+      "poder_milhoes": 99.9,
+      "nivel": 30,
+      "ultima_atividade": "2h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Sub ZeRo 007",
+      "posto": "R3",
+      "poder_milhoes": 134.4,
+      "nivel": 30,
+      "ultima_atividade": "online",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Lituânia",
+      "posto": "R3",
+      "poder_milhoes": 86,
+      "nivel": 30,
+      "ultima_atividade": "online",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Renatobrittes",
+      "posto": "R3",
+      "poder_milhoes": 90.3,
+      "nivel": 30,
+      "ultima_atividade": "online",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Dourado 666",
+      "posto": "R3",
+      "poder_milhoes": 123.7,
+      "nivel": 30,
+      "ultima_atividade": "1m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Portela Aldo",
+      "posto": "R3",
+      "poder_milhoes": 107.8,
+      "nivel": 30,
+      "ultima_atividade": "1m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Wh1te Cat",
+      "posto": "R3",
+      "poder_milhoes": 105.2,
+      "nivel": 30,
+      "ultima_atividade": "6m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "DanTagata",
+      "posto": "R3",
+      "poder_milhoes": 100.4,
+      "nivel": 30,
+      "ultima_atividade": "8m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Jessica Rabbit Br",
+      "posto": "R3",
+      "poder_milhoes": 64.3,
+      "nivel": 28,
+      "ultima_atividade": "17m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Meliodas Evil",
+      "posto": "R3",
+      "poder_milhoes": 91.5,
+      "nivel": 30,
+      "ultima_atividade": "18m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Natalina94",
+      "posto": "R3",
+      "poder_milhoes": 109,
+      "nivel": 30,
+      "ultima_atividade": "19m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "mandaloriano",
+      "posto": "R3",
+      "poder_milhoes": 57.2,
+      "nivel": 30,
+      "ultima_atividade": "19m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "qpato",
+      "posto": "R3",
+      "poder_milhoes": 85.7,
+      "nivel": 30,
+      "ultima_atividade": "21m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Pecansandies02560",
+      "posto": "R3",
+      "poder_milhoes": 63.4,
+      "nivel": 30,
+      "ultima_atividade": "22m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Naelton vejeve",
+      "posto": "R3",
+      "poder_milhoes": 93,
+      "nivel": 30,
+      "ultima_atividade": "39m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "tixca",
+      "posto": "R3",
+      "poder_milhoes": 63.5,
+      "nivel": 30,
+      "ultima_atividade": "55m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "MarechalRondon",
+      "posto": "R3",
+      "poder_milhoes": 123.8,
+      "nivel": 30,
+      "ultima_atividade": "55m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "LOGAN25",
+      "posto": "R3",
+      "poder_milhoes": 90.6,
+      "nivel": 30,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Padilha Boladona",
+      "posto": "R3",
+      "poder_milhoes": 105.4,
+      "nivel": 30,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Major Landes",
+      "posto": "R3",
+      "poder_milhoes": 107.3,
+      "nivel": 30,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "mr llama08",
+      "posto": "R3",
+      "poder_milhoes": 94,
+      "nivel": 30,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Jim Robert",
+      "posto": "R3",
+      "poder_milhoes": 116.7,
+      "nivel": 30,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Cardalu",
+      "posto": "R3",
+      "poder_milhoes": 92.2,
+      "nivel": 28,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Rafael kisseco",
+      "posto": "R3",
+      "poder_milhoes": 83.9,
+      "nivel": 26,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "douglascabral",
+      "posto": "R3",
+      "poder_milhoes": 125.8,
+      "nivel": 30,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "LOOCHE",
+      "posto": "R3",
+      "poder_milhoes": 55.9,
+      "nivel": 30,
+      "ultima_atividade": "2h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "TnTzinhoO",
+      "posto": "R3",
+      "poder_milhoes": 127.6,
+      "nivel": 30,
+      "ultima_atividade": "2h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "brunoxp01",
+      "posto": "R3",
+      "poder_milhoes": 103.2,
+      "nivel": 30,
+      "ultima_atividade": "2h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "rancharias",
+      "posto": "R3",
+      "poder_milhoes": 104.4,
+      "nivel": 30,
+      "ultima_atividade": "2h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Hooks Mustang",
+      "posto": "R3",
+      "poder_milhoes": 66.3,
+      "nivel": 28,
+      "ultima_atividade": "2h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Zaca base",
+      "posto": "R3",
+      "poder_milhoes": 98.6,
+      "nivel": 30,
+      "ultima_atividade": "4h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Albert Phish",
+      "posto": "R3",
+      "poder_milhoes": 92.5,
+      "nivel": 30,
+      "ultima_atividade": "5h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Henrique Dias",
+      "posto": "R3",
+      "poder_milhoes": 109.8,
+      "nivel": 29,
+      "ultima_atividade": "5h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "3학년반장",
+      "posto": "R3",
+      "poder_milhoes": 103.2,
+      "nivel": 30,
+      "ultima_atividade": "10h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Deeeez73",
+      "posto": "R3",
+      "poder_milhoes": 46.1,
+      "nivel": 30,
+      "ultima_atividade": "21h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Matiassilva",
+      "posto": "R3",
+      "poder_milhoes": 46.5,
+      "nivel": 30,
+      "ultima_atividade": "1d",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Rf 1",
+      "posto": "R3",
+      "poder_milhoes": 136.6,
+      "nivel": 30,
+      "ultima_atividade": "2d",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Snoopy lover",
+      "posto": "R2",
+      "poder_milhoes": 71.5,
+      "nivel": 29,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Ralph75",
+      "posto": "R2",
+      "poder_milhoes": 88.9,
+      "nivel": 30,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "comando estermar",
+      "posto": "R2",
+      "poder_milhoes": 48.2,
+      "nivel": 29,
+      "ultima_atividade": "8h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Bate pesadão",
+      "posto": "R1",
+      "poder_milhoes": 30.9,
+      "nivel": 24,
+      "ultima_atividade": "online",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Carlota26",
+      "posto": "R1",
+      "poder_milhoes": 40.3,
+      "nivel": 21,
+      "ultima_atividade": "online",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "LennartBoy",
+      "posto": "R1",
+      "poder_milhoes": 58.2,
+      "nivel": 26,
+      "ultima_atividade": "29m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "LoreninhaLost",
+      "posto": "R1",
+      "poder_milhoes": 62.3,
+      "nivel": 30,
+      "ultima_atividade": "34m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Adrianinhow",
+      "posto": "R1",
+      "poder_milhoes": 42.7,
+      "nivel": 27,
+      "ultima_atividade": "45m",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Rick Grimeess",
+      "posto": "R1",
+      "poder_milhoes": 76,
+      "nivel": 26,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Augusto gois",
+      "posto": "R1",
+      "poder_milhoes": 69.7,
+      "nivel": 28,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "JJ110QT",
+      "posto": "R1",
+      "poder_milhoes": 70,
+      "nivel": 29,
+      "ultima_atividade": "1h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "david4073",
+      "posto": "R1",
+      "poder_milhoes": 28.5,
+      "nivel": 20,
+      "ultima_atividade": "2h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Hewhoshallnotbenamed",
+      "posto": "R1",
+      "poder_milhoes": 43.4,
+      "nivel": 25,
+      "ultima_atividade": "2h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Lair74",
+      "posto": "R1",
+      "poder_milhoes": 44.1,
+      "nivel": 23,
+      "ultima_atividade": "2h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "AndretTiba",
+      "posto": "R1",
+      "poder_milhoes": 40.6,
+      "nivel": 25,
+      "ultima_atividade": "2h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "zicors",
+      "posto": "R1",
+      "poder_milhoes": 57.3,
+      "nivel": 25,
+      "ultima_atividade": "2h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Geni Bahia",
+      "posto": "R1",
+      "poder_milhoes": 53.9,
+      "nivel": 26,
+      "ultima_atividade": "3h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "General Birão",
+      "posto": "R1",
+      "poder_milhoes": 68,
+      "nivel": 29,
+      "ultima_atividade": "5h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Catatau o Homem mal",
+      "posto": "R1",
+      "poder_milhoes": 25.6,
+      "nivel": 22,
+      "ultima_atividade": "5h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "HP Tex",
+      "posto": "R1",
+      "poder_milhoes": 45.3,
+      "nivel": 25,
+      "ultima_atividade": "7h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Aitana Lu",
+      "posto": "R1",
+      "poder_milhoes": 56.9,
+      "nivel": 28,
+      "ultima_atividade": "17h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Tagnos",
+      "posto": "R1",
+      "poder_milhoes": 57.6,
+      "nivel": 26,
+      "ultima_atividade": "21h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "burey",
+      "posto": "R1",
+      "poder_milhoes": 72.1,
+      "nivel": 29,
+      "ultima_atividade": "21h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Agus R",
+      "posto": "R1",
+      "poder_milhoes": 72.7,
+      "nivel": 24,
+      "ultima_atividade": "23h",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Comandante Alex586",
+      "posto": "R1",
+      "poder_milhoes": 78.2,
+      "nivel": 29,
+      "ultima_atividade": "1d",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Marquiqui5",
+      "posto": "R1",
+      "poder_milhoes": 58.8,
+      "nivel": 24,
+      "ultima_atividade": "1d",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "ClaudioJuniorMed",
+      "posto": "R1",
+      "poder_milhoes": 48.4,
+      "nivel": 29,
+      "ultima_atividade": "1d",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "MISHU0101",
+      "posto": "R1",
+      "poder_milhoes": 62.8,
+      "nivel": 29,
+      "ultima_atividade": "1d",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "BECCK",
+      "posto": "R1",
+      "poder_milhoes": 35.1,
+      "nivel": 27,
+      "ultima_atividade": "2d",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "I am a MaryJane",
+      "posto": "R1",
+      "poder_milhoes": 23.4,
+      "nivel": 24,
+      "ultima_atividade": "2d",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "patito84",
+      "posto": "R1",
+      "poder_milhoes": 26.9,
+      "nivel": 24,
+      "ultima_atividade": "3d",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Irving XeroTemor",
+      "posto": "R1",
+      "poder_milhoes": 68.7,
+      "nivel": 29,
+      "ultima_atividade": "6d",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "AllurbaseRbelong2us",
+      "posto": "R1",
+      "poder_milhoes": 36.5,
+      "nivel": 28,
+      "ultima_atividade": "8d",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    },
+    {
+      "nome": "Apolo Berlim",
+      "posto": "R1",
+      "poder_milhoes": 64.9,
+      "nivel": 30,
+      "ultima_atividade": "9d",
+      "marcador_base": null,
+      "origem": "screenshots_2026-12-01"
+    }
+  ]
+}
