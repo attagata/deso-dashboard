@@ -13,7 +13,7 @@
     "reported_members": 79,
     "alliance_power": 6221166992,
     "observed_named_players": 79,
-    "power_records": 78,
+    "power_records": 79,
     "imported_summary": {
       "total_records": 79,
       "ranks": {
@@ -29,7 +29,7 @@
       "members_left": []
     },
     "source_archive": "source-data/deso_2026-12-01.json",
-    "coverage_note": "79 jogadores capturados; Power do R5 não visível na lista e mantido null. Nenhum evento de membresia inferido sem histórico.",
+    "coverage_note": "79 jogadores capturados; Power individual disponível para os 79 membros, incluindo R5 (137.3M) confirmado por screenshot complementar do perfil em 2026-12-01. Nenhum evento de membresia inferido sem histórico.",
     "confirmed_new_member_ids": []
   },
   "observations": [
@@ -37,13 +37,13 @@
       "player_id": "p091",
       "name": "Dogs R Big x2",
       "rank": "R5",
-      "power_m": null,
+      "power_m": 137.3,
       "base_level": 30,
       "last_seen": "online",
       "last_seen_minutes": null,
       "online_at_capture": true,
       "visible": true,
-      "source": "screenshots 2026-12-01",
+      "source": "screenshots 2026-12-01; supplementary player profile screenshot provided 2026-12-01 (Power 137.3M)",
       "identity_uncertain": false
     },
     {
